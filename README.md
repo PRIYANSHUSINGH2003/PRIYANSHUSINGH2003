@@ -1,11 +1,31 @@
 <table width="100%">
   <tr>
-    <td width="100%" valign="top">
+    <td width="25%" valign="top" align="center">
+      <img src="https://raw.githubusercontent.com/PRIYANSHUSINGH2003/PRIYANSHUSINGH2003/main/profile-avatar.jpg" width="180" alt="Priyanshu Singh" />
+      <h2>Priyanshu Singh</h2>
+      <p><strong>@PRIYANSHUSINGH2003</strong></p>
+      <p><em>Building scalable solutions with code and creativity.</em></p>
+      <hr />
+      <p>📍 <strong>New Delhi, India</strong></p>
+      <p>🎓 <strong>MCA (In Progress)</strong><br />Don Bosco Institute of Technology, Delhi<br />2025–Present</p>
+      <p>🎓 <strong>BCA — Computer Science</strong><br />Trinity Institute of Professional Studies<br />2021–2024</p>
+      <hr />
+      <h3>Let's Connect</h3>
+      <p>Open to software engineering, full-stack, backend and applied AI opportunities.</p>
+      <p><a href="https://priyanshusinghportfolio.onrender.com/">Portfolio</a></p>
+      <p><a href="https://www.linkedin.com/in/priyanshu-singh-dev/">LinkedIn</a></p>
+      <p><a href="https://x.com/hacker127112593">X / Twitter</a></p>
+      <p><a href="https://www.hackerrank.com/profile/priyanshusingh07">HackerRank</a></p>
+      <p><a href="mailto:priyanshusingh00004@gmail.com">Email</a></p>
+      <hr />
+      <p><em>Dream Big. Code Better. Build for Tomorrow.</em></p>
+    </td>
+    <td width="75%" valign="top">
       <h1>Priyanshu Singh</h1>
-      <h3>Full-Stack Software Engineer • Next.js • React.js • Java • Python</h3>
-      <p><em>Building scalable web applications, real-time systems, and evidence-first AI tools.</em></p>
+      <h3>Full-Stack Developer | AI Enthusiast | Problem Solver</h3>
+      <p><em>Building scalable solutions with modern technologies.</em></p>
       <p>
-        <a href="https://vercel.app"><img src="https://img.shields.io/badge/Portfolio-Website-111827?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+        <a href="https://priyanshusinghportfolio.onrender.com/"><img src="https://img.shields.io/badge/Portfolio-Website-111827?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
         <a href="https://www.linkedin.com/in/priyanshu-singh-dev/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
         <a href="https://x.com/hacker127112593"><img src="https://img.shields.io/badge/X-Follow-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
         <a href="https://www.hackerrank.com/profile/priyanshusingh07"><img src="https://img.shields.io/badge/HackerRank-Profile-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white" alt="HackerRank" /></a>
@@ -14,53 +34,19 @@
       <hr />
       <table width="100%">
         <tr>
-          <h2>👨‍💻 About Me</h2>
-<p>
-  Software Developer focused on full-stack web development, backend APIs, real-time applications, and applied AI/ML. I enjoy taking a problem from requirements through implementation, testing, and deployment—with an emphasis on maintainable code, clean architecture, and clear system boundaries.
-</p>
-
-<table width="100%">
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🎓 Education</h3>
-      <p>
-        <strong>Master of Computer Applications (MCA)</strong><br />
-        Don Bosco Institute of Technology, New Delhi<br />
-        <em>Sep 2025 – Present</em>
-      </p>
-      <p>
-        <strong>Bachelor of Computer Applications (BCA) — Computer Science</strong><br />
-        Trinity Institute of Professional Studies, New Delhi<br />
-        <em>2021 – 2024</em>
-      </p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>⚙️ Engineering Focus</h3>
-      <ul>
-        <li>Full-stack product development (Next.js, React, TypeScript)</li>
-        <li>REST API design and scalable backend integration</li>
-        <li>Real-time systems and event-driven communication</li>
-        <li>AI-assisted workflows and data-driven applications</li>
-      </ul>
-    </td>
-  </tr>
-</table>
-
-<h2>💼 Experience Highlights</h2>
-<ul>
-  <li>
-    <strong>Engineer's Cradle</strong> — Web Developer Intern &nbsp;·&nbsp; <em>Jan 2025 – Jul 2025</em><br />
-    Built responsive React.js and Next.js interfaces, reusable UI components, and Zustand/React Query state management—cutting frontend development time by <strong>20%</strong>.
-  </li>
-  <li>
-    <strong>NOXALGO LLP</strong> — Next.js Developer &amp; SEO Intern &nbsp;·&nbsp; <em>Dec 2024 – Mar 2025</em><br />
-    Engineered server-rendered Next.js applications, responsive UI components, and REST API integrations while driving a <strong>30% increase</strong> in organic traffic and search visibility.
-  </li>
-  <li>
-    <strong>UptoSkills</strong> — Web Developer Intern &nbsp;·&nbsp; <em>Aug 2023 – Oct 2023</em><br />
-    Built and deployed <strong>5+ websites</strong> using PHP and MySQL, improving page load performance by <strong>25%</strong> and application security by <strong>15%</strong> through code refactoring.
-  </li>
-</ul>
+          <td width="53%" valign="top">
+            <h2>👨‍💻 About Me</h2>
+            <p>MCA Computer Applications student focused on full-stack development, AI/ML, backend engineering and real-time applications. I enjoy building practical products, solving engineering problems and taking projects from implementation through testing and deployment.</p>
+          </td>
+          <td width="47%" valign="top">
+            <h2>💼 Experience Highlights</h2>
+            <ul>
+              <li><strong>IBM — Frontend Developer Intern</strong><br /><em>Jun–Jul 2023</em><br />Built a Netflix clone using frontend technologies.</li>
+              <li><strong>UptoSkills — Web Developer Intern</strong><br /><em>Aug–Oct 2023</em><br />Built and deployed <strong>5+ websites</strong>; resume-reported improvements of <strong>25% in performance</strong> and <strong>15% in security</strong>.</li>
+              <li><strong>NOXALGO LLP — Next.js Developer &amp; SEO Intern</strong><br /><em>Dec 2024–Mar 2025</em><br />Worked with Next.js, MongoDB and REST APIs; resume-reported <strong>30% improvement in organic traffic and visibility</strong>.</li>
+              <li><strong>Engineer's Cradle — Web Developer Intern</strong><br /><em>Jan–Jul 2025</em><br />Built reusable React/Next.js components and state management; resume-reported <strong>20% reduction in development time</strong>.</li>
+            </ul>
+          </td>
         </tr>
       </table>
       <hr />
@@ -102,10 +88,10 @@
           <td valign="top"><a href="https://github.com/PRIYANSHUSINGH2003/gitinsight">View project ↗</a></td>
         </tr>
         <tr>
-          <td valign="top"><strong>HackerChat</strong></td>
-          <td valign="top">Real-time chat application built around Socket.IO events and an Express server for message exchange between connected clients.</td>
-          <td valign="top">React, Node.js, Express, Socket.IO, Tailwind CSS</td>
-          <td valign="top"><a href="https://github.com/PRIYANSHUSINGH2003/RealChatApp">View project ↗</a></td>
+          <td valign="top"><strong>Jobform Automator</strong></td>
+          <td valign="top">AI-assisted refund-support workflow. Mistral function calling orchestrates backend tools while a deterministic server-side policy engine validates refund decisions and supports audit logging.</td>
+          <td valign="top">Next.js 16, React 19, TypeScript, Mistral AI, Zod</td>
+          <td valign="top"><a href="https://github.com/PRIYANSHUSINGH2003/jobform-automator-refund-agent">View project ↗</a></td>
         </tr>
         <tr>
           <td valign="top"><strong>AgriSakhi</strong></td>
