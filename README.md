@@ -1,78 +1,72 @@
-![logo](https://github.com/PRIYANSHUSINGH2003/PRIYANSHUSINGH2003/blob/fb1d139bf8f1e20708d3d7da7ef9cd592d10f612/Priyanshu%20Singh.jpg)
+<div align="center">
 
-<!-- Banner -->
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&duration=3000&pause=1000&color=0AFFEF&center=true&vCenter=true&width=435&lines=Hi+%F0%9F%91%8B%2C+I'm+Priyanshu+Singh!;Software+Developer+%F0%9F%92%BB;Lifelong+Learner+%F0%9F%93%9A;Tech+Enthusiast+%F0%9F%A4%96" alt="Typing SVG" />
-</p>
+# Priyanshu Singh
 
-<h1 align="center">Welcome to My GitHub 👨‍💻</h1>
-<h3 align="center">A Passionate Software Developer from India 🇮🇳</h3>
-<img align="right" alt="coding" width="400" src="https://cdn.dribbble.com/users/1019864/screenshots/3079099/codeloop.gif">
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=priyanshusingh2003&label=Profile%20views&color=0e75b6&style=flat" alt="priyanshusingh2003"/> </p>
+### Full-Stack Software Developer | Backend & AI Applications
 
-<p align="left"> <a href="https://twitter.com/hacker127112593" target="blank"><img src="https://img.shields.io/twitter/follow/hacker127112593?logo=twitter&style=for-the-badge" alt="hacker127112593" /></a> </p>
+Building practical web products, real-time experiences, and AI-assisted workflows with clear API and data boundaries.
 
-- 🔭 I’m currently Fresher.
+**New Delhi, India** · **MCA, Don Bosco Institute of Technology — In Progress**
 
-### 🔭 Projects I'm Proud Of
-- 🌐 [**AnalysisMaster**](https://data-progress-report.streamlit.app/) — Data Analysis & Reporting Tool  
-- ☁️ [**Weather App**](https://weather-detail-api-app.netlify.app) — Real-Time Weather Forecast  
-- 💬 [**Hacker Chat App**](https://chatapp-lctw.onrender.com/) — Real-Time Chat Platform  
-- ☕ [**Coffee Website**](https://coffeeshopwebsitedemo.netlify.app/) — Coffee Shop Online Presence  
-- 📄 [**Resume Generator**](https://cv-and-resume-generator.netlify.app/) — Instant Resume Builder  
+<a href="https://priyanshusinghportfolio.onrender.com/">
+  <img src="https://img.shields.io/badge/Portfolio-Website-111827?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
+</a>
+<a href="https://www.linkedin.com/in/priyanshu-singh-dev/">
+  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+</a>
+<a href="https://github.com/PRIYANSHUSINGH2003">
+  <img src="https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+</a>
+<a href="mailto:priyanshusingh00004@gmail.com">
+  <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+</a>
+<a href="https://www.youtube.com/channel/UCN8ii2E7SvSnXS5fQ_JsuZw">
+  <img src="https://img.shields.io/badge/YouTube-Channel-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" />
+</a>
 
----
-### 🌱 I'm currently learning:
-- **Java**, **Python**, **Machine Learning**, **Software Engineering**  
-- Advanced Concepts in **AI**, **Network Security**, and **Software Architecture**.
-- 👨‍💻 All of my projects are available at [Portfolio Website](https://priyanshusinghportfolio.onrender.com/)
-- 👨‍💻 All of my projects are available at [Portfolio Website](https://my-portfolio-website-0.netlify.app/)
----
-
-### 👨‍💻 About Me
-- 🎓 **Bachelors of Computer Applications (Computer Science)** from **Guru Gobind Singh Indraprastha University (GGSIPU), Dwarka, New Delhi**
-- 🌱 Currently learning **Java Programming, Software Engineering, Network Security**
-- 💻 Interested in **Software Development, Machine Learning, and AI**
-- 💬 Ask me about **my journey in Software Development, Programming Languages, and Machine Learning**
-- 📫 How to reach me **priyanshusingh00004@gmail.com**
-- 📄 Know about my experiences [Resume](https://docs.google.com/document/d/13T1suCL8hoPA40v6Eqy8sEhoO1rFqa7p9Yf-DMBqI_w/edit?usp=drive_web&ouid=104491465904036856215)
-- ⚡ Fun fact **I am funny😂**
-  
----
-### 📫 Contact Me  
-📧 **priyanshusingh00004@gmail.com**  
-📄 [My Resume](https://docs.google.com/document/d/13T1suCL8hoPA40v6Eqy8sEhoO1rFqa7p9Yf-DMBqI_w/edit)  
-🌐 [Portfolio 1](https://priyanshusinghportfolio.onrender.com) | [Portfolio 2](https://my-portfolio-website-0.netlify.app/)  
+</div>
 
 ---
 
-### 🌐 Connect with Me  
-<p align="left">
-  <a href="https://twitter.com/hacker127112593"><img src="https://img.shields.io/badge/-Twitter-1DA1F2?style=flat-square&logo=twitter&logoColor=white"/></a>
-  <a href="https://linkedin.com/in/priyanshusingh2003"><img src="https://img.shields.io/badge/-LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white"/></a>
-  <a href="https://fb.com/priyanshusingh.rajawat.37"><img src="https://img.shields.io/badge/-Facebook-1877F2?style=flat-square&logo=facebook&logoColor=white"/></a>
-  <a href="https://instagram.com/___priyanshusinghrajawat___/"><img src="https://img.shields.io/badge/-Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white"/></a>
-  <a href="https://www.youtube.com/c/@technicalworld9464"><img src="https://img.shields.io/badge/-YouTube-FF0000?style=flat-square&logo=youtube&logoColor=white"/></a>
-  <a href="https://www.hackerrank.com/profile/priyanshusingh07"><img src="https://img.shields.io/badge/-HackerRank-2EC866?style=flat-square&logo=hackerrank&logoColor=white"/></a>
-</p>
+## Experience & Education
 
----
+- **Engineer's Cradle — Web Developer Intern** · Jan 2025–Jul 2025: Built reusable React/Next.js UI components and Zustand-based state management, reducing development time by **20%**.
+- **NOXALGO LLP — Next.js Developer & SEO Intern** · Dec 2024–Mar 2025: Developed SSR pages and REST API integrations; SEO improvements increased organic traffic and visibility by **30%**.
+- **UptoSkills — Web Developer Intern** · Aug 2023–Oct 2023: Built and deployed **5+ WordPress websites**; performance and security optimizations were reported at **25%** and **15%**, respectively.
+- **Education:** Pursuing an **MCA** at Don Bosco Institute of Technology, New Delhi; completed a **BCA in Computer Science** at Trinity Institute of Professional Studies (2021–2024).
 
-### 🛠️ Technologies & Tools
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=java,python,cpp,react,nodejs,express,mysql,php,html,css,tailwind,flask,bootstrap,photoshop,js,matlab,oracle" />
-</p>
+## Technical Skills
 
----
+**Languages**
 
-### 📈 GitHub Stats
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=priyanshusingh2003&show_icons=true&theme=radical" alt="Priyanshu Singh's GitHub stats"/>
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=priyanshusingh2003&theme=radical" alt="GitHub Streak"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=priyanshusingh2003&layout=compact&theme=radical" alt="Top Languages"/>
-</p>
+![Languages](https://skillicons.dev/icons?i=java,py,cpp,php,js,ts&perline=8)
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0AFFEF&height=120&section=footer"/>
-</p>
+**Frontend**
 
+![Frontend](https://skillicons.dev/icons?i=react,nextjs,html,css,tailwind,bootstrap&perline=8)
+
+**Backend & Databases**
+
+![Backend and databases](https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql,sqlite&perline=8)
+
+**AI & DevOps**
+
+![AI and DevOps](https://skillicons.dev/icons?i=sklearn,git,github,githubactions&perline=8)
+
+*Additional tools:* Socket.IO, REST APIs, Mistral AI, Zod, NumPy, Pandas, Matplotlib, WordPress, Husky, and Prettier.
+
+## Featured Engineering Projects
+
+| Project | Impact & Architecture | Tech Stack | Link |
+|---|---|---|---|
+| **Jobform Automator** | AI-assisted e-commerce refund agent. Mistral tool calling coordinates customer/order lookups while a deterministic server-side policy engine validates decisions; includes structured execution and audit logs. | Next.js 16, React 19, TypeScript, Mistral AI, Zod, Tailwind CSS | [Repository](https://github.com/PRIYANSHUSINGH2003/jobform-automator-refund-agent) |
+| **HackerChat** | Real-time chat application using Socket.IO/WebSockets with a React client and Node/Express server. | React, Node.js, Express, Socket.IO, Tailwind CSS | [Live Demo](https://chatapp-lctw.onrender.com/) |
+| **Cybersecurity Graph-RAG Pipeline** | Ingests cybersecurity records from MongoDB into a NetworkX graph of hosts, ports, services, and vulnerabilities, then answers relationship and inference queries. | Python, MongoDB, NetworkX, SentenceTransformers | [Repository](https://github.com/PRIYANSHUSINGH2003/RAG-Pipeline-for-Cybersecurity-Data-Ingestion-and-Inference) |
+
+## GitHub Streak
+
+<div align="center">
+
+![GitHub Streak](https://streak-stats.demolab.com?user=PRIYANSHUSINGH2003&theme=github-dark-blue&hide_border=true)
+
+</div>
