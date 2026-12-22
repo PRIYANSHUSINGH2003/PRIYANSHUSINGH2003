@@ -2,7 +2,7 @@
 <tr>
 <td width="25%" valign="top" align="center">
 
-<img src="https://raw.githubusercontent.com/PRIYANSHUSINGH2003/PRIYANSHUSINGH2003/main/profile-avatar.png" width="180" alt="Priyanshu Singh profile photo" />
+<img src="https://raw.githubusercontent.com/PRIYANSHUSINGH2003/PRIYANSHUSINGH2003/main/profile-avatar.jpg" width="180" alt="Priyanshu Singh profile photo" />
 
 # Priyanshu Singh
 
@@ -26,17 +26,13 @@ Trinity Institute of Professional Studies
 
 ### Let's Connect
 
-Open to Software Engineering, Full-Stack, Backend and AI/ML opportunities.
+Open to SDE, Full-Stack, Backend and AI/ML opportunities.
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-2563EB?style=for-the-badge&logo=vercel&logoColor=white)](https://priyanshusinghportfolio.onrender.com/)
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/priyanshu-singh-dev/)
-
-[![X](https://img.shields.io/badge/X-Follow-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/hacker127112593)
-
-[![HackerRank](https://img.shields.io/badge/HackerRank-Profile-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white)](https://www.hackerrank.com/profile/priyanshusingh07)
-
-[![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:priyanshusingh00004@gmail.com)
+[Portfolio](https://priyanshusinghportfolio.onrender.com/)  
+[LinkedIn](https://www.linkedin.com/in/priyanshu-singh-dev/)  
+[X / Twitter](https://x.com/hacker127112593)  
+[HackerRank](https://www.hackerrank.com/profile/priyanshusingh07)  
+[Email](mailto:priyanshusingh00004@gmail.com)
 
 ---
 
@@ -65,21 +61,24 @@ Open to Software Engineering, Full-Stack, Backend and AI/ML opportunities.
 
 ## 👨‍💻 About Me
 
-MCA Computer Applications student focused on full-stack development, backend engineering, real-time applications, and applied AI/ML. I enjoy turning practical problems into reliable software, from system design and API integration to testing and deployment.
+MCA Computer Applications student with a focus on full-stack development, AI/ML, backend engineering, and real-time applications. I enjoy building real-world projects, solving practical problems, and continuously learning new technologies.
 
 </td>
 <td width="47%" valign="top">
 
 ## 💼 Experience Highlights
 
-- **Engineer's Cradle** — Web Developer Intern  
-  *Jan–Jul 2025* · Reusable components and state management; **20% less development time** reported.
+- **IBM — Frontend Developer Intern**  
+  *Jun–Jul 2023* · Built a Netflix clone using frontend technologies.
 
-- **NOXALGO LLP** — Next.js Developer & SEO Intern  
-  *Dec 2024–Mar 2025* · SSR apps, REST APIs and SEO; **30% organic visibility improvement** reported.
+- **UptoSkills — Web Developer Intern**  
+  *Aug–Oct 2023* · Built **5+ websites**; resume reports **25% performance improvement** and **15% security improvement**.
 
-- **UptoSkills** — Web Developer Intern  
-  *Aug–Oct 2023* · **5+ websites**; **25% performance** and **15% security improvement** reported.
+- **NOXALGO LLP — Next.js Developer & SEO Intern**  
+  *Dec 2024–Mar 2025* · Next.js, MongoDB and REST APIs; **30% organic traffic / visibility improvement** reported.
+
+- **Engineer's Cradle — Web Developer Intern**  
+  *Jan–Jul 2025* · Reusable React/Next.js components and state management; **20% reduction in development time** reported.
 
 </td>
 </tr>
@@ -95,28 +94,28 @@ MCA Computer Applications student focused on full-stack development, backend eng
 
 **Languages**
 
-<img src="https://skillicons.dev/icons?i=java,python,cpp,php&perline=4" alt="Java, Python, C++, PHP" />
+<img src="https://skillicons.dev/icons?i=java,python,cpp,php&perline=8" alt="Java, Python, C++, PHP" />
 
 </td>
 <td width="25%" valign="top">
 
 **Frontend**
 
-<img src="https://skillicons.dev/icons?i=react,nextjs,html,css,tailwind,bootstrap&perline=3" alt="React, Next.js, HTML, CSS, Tailwind, Bootstrap" />
+<img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,html,css,bootstrap&perline=8" alt="React, Next.js, Tailwind, HTML, CSS, Bootstrap" />
 
 </td>
 <td width="25%" valign="top">
 
 **Backend / Databases**
 
-<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql,sqlite&perline=3" alt="Node.js, Express, MongoDB, MySQL, SQLite" />
+<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql,sqlite&perline=8" alt="Node.js, Express, MongoDB, MySQL, SQLite" />
 
 </td>
 <td width="25%" valign="top">
 
 **AI / DevOps**
 
-<img src="https://skillicons.dev/icons?i=git,github,githubactions,docker&perline=4" alt="Git, GitHub, GitHub Actions, Docker" />
+<img src="https://skillicons.dev/icons?i=git,github,githubactions&perline=8" alt="Git, GitHub, GitHub Actions" />
 
 </td>
 </tr>
@@ -137,15 +136,15 @@ MCA Computer Applications student focused on full-stack development, backend eng
 </tr>
 <tr>
 <td valign="top"><strong>GitInsight</strong></td>
-<td valign="top">Evidence-first GitHub engineering analysis. Deterministic analysis remains the source of truth; optional AI narration cannot change evidence scores. Includes dashboard, API and CLI.</td>
-<td valign="top">Python, Streamlit, FastAPI, Plotly, Mistral, Groq</td>
+<td valign="top">AI-assisted GitHub engineering analysis with deterministic evidence scoring, repository-health signals and optional AI narration. Includes dashboard, API and CLI.</td>
+<td valign="top">Python, Streamlit, FastAPI, Mistral, Groq</td>
 <td valign="top">[View ↗](https://github.com/PRIYANSHUSINGH2003/gitinsight)</td>
 </tr>
 <tr>
-<td valign="top"><strong>Jobform Automator</strong></td>
-<td valign="top">AI-assisted refund-support workflow. Mistral function calling orchestrates backend tools while a deterministic server-side policy engine validates refund decisions and supports audit logging.</td>
-<td valign="top">Next.js 16, React 19, TypeScript, Mistral AI, Zod</td>
-<td valign="top">[View ↗](https://github.com/PRIYANSHUSINGH2003/jobform-automator-refund-agent)</td>
+<td valign="top"><strong>HackerChat</strong></td>
+<td valign="top">Real-time chat application built around Socket.IO events and an Express server for message exchange between connected clients.</td>
+<td valign="top">React, Node.js, Express, Socket.IO, Tailwind CSS</td>
+<td valign="top">[View ↗](https://github.com/PRIYANSHUSINGH2003/RealChatApp)</td>
 </tr>
 <tr>
 <td valign="top"><strong>AgriSakhi</strong></td>
